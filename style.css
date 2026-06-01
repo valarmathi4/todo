@@ -1,0 +1,12 @@
+body{
+    font-family:arial;
+    color:rgb(33, 14, 130);
+    background:gold;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:50px;
+}
+.Done{
+    text-decoration:line-through;
+}
